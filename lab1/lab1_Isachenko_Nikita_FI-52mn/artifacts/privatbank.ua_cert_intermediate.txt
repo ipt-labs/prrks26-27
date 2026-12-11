@@ -1,0 +1,48 @@
+# Command: openssl x509 -in privatbank.ua_chain_1.pem -noout -subject -issuer -dates -ext basicConstraints,keyUsage,authorityInfoAccess,crlDistributionPoints,nameConstraints + key/sig alg
+# Date: 2026-12-11 10:50:01 EET
+# OpenSSL 3.6.1 27 Jan 2026 (Library: OpenSSL 3.6.1 27 Jan 2026)
+
+subject=C=US, O=Amazon, CN=Amazon RSA 2048 M01
+issuer=C=US, O=Amazon, CN=Amazon Root CA 1
+notBefore=Aug 23 22:21:28 2022 GMT
+notAfter=Aug 23 22:21:28 2030 GMT
+X509v3 Basic Constraints: critical
+    CA:TRUE, pathlen:0
+X509v3 Key Usage: critical
+    Digital Signature, Certificate Sign, CRL Sign
+Authority Information Access: 
+    OCSP - URI:http://ocsp.rootca1.amazontrust.com
+    CA Issuers - URI:http://crt.rootca1.amazontrust.com/rootca1.cer
+X509v3 CRL Distribution Points: 
+    Full Name:
+      URI:http://crl.rootca1.amazontrust.com/rootca1.crl
+
+                Public-Key: (2048 bit)
+            Public Key Algorithm: rsaEncryption
+        Signature Algorithm: sha256WithRSAEncryption
+    Signature Algorithm: sha256WithRSAEncryption
+----------------------------------------
+# Command: openssl x509 -in privatbank.ua_chain_2.pem -noout -subject -issuer -dates -ext basicConstraints,keyUsage,authorityInfoAccess,crlDistributionPoints,nameConstraints + key/sig alg
+# Date: 2026-12-11 10:50:01 EET
+# OpenSSL 3.6.1 27 Jan 2026 (Library: OpenSSL 3.6.1 27 Jan 2026)
+
+subject=C=US, O=Amazon, CN=Amazon Root CA 1
+issuer=C=US, ST=Arizona, L=Scottsdale, O=Starfield Technologies, Inc., CN=Starfield Services Root Certificate Authority - G2
+notBefore=May 25 12:00:00 2015 GMT
+notAfter=Dec 31 01:00:00 2037 GMT
+X509v3 Basic Constraints: critical
+    CA:TRUE
+X509v3 Key Usage: critical
+    Digital Signature, Certificate Sign, CRL Sign
+Authority Information Access: 
+    OCSP - URI:http://ocsp.rootg2.amazontrust.com
+    CA Issuers - URI:http://crt.rootg2.amazontrust.com/rootg2.cer
+X509v3 CRL Distribution Points: 
+    Full Name:
+      URI:http://crl.rootg2.amazontrust.com/rootg2.crl
+
+                Public-Key: (2048 bit)
+            Public Key Algorithm: rsaEncryption
+        Signature Algorithm: sha256WithRSAEncryption
+    Signature Algorithm: sha256WithRSAEncryption
+----------------------------------------

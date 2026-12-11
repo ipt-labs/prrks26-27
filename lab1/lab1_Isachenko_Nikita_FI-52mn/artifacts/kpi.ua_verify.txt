@@ -1,0 +1,19 @@
+# Command: openssl verify (chain from server, root from system trust stores)
+# Date: 2026-12-11 10:50:03 EET
+# OpenSSL 3.6.1 27 Jan 2026 (Library: OpenSSL 3.6.1 27 Jan 2026)
+
+## a) Homebrew OpenSSL default CA file (OPENSSLDIR: "/opt/homebrew/etc/openssl@3")
+kpi.ua_chain_0.pem: OK
+Chain:
+depth=0: CN=kpi.ua (untrusted)
+depth=1: C=US, O=Let's Encrypt, CN=YE1 (untrusted)
+depth=2: C=US, O=ISRG, CN=Root YE (untrusted)
+depth=3: C=US, O=Internet Security Research Group, CN=ISRG Root X2
+
+## b) macOS system roots (security find-certificate -a -p SystemRootCertificates.keychain)
+kpi.ua_chain_0.pem: OK
+Chain:
+depth=0: CN=kpi.ua (untrusted)
+depth=1: C=US, O=Let's Encrypt, CN=YE1 (untrusted)
+depth=2: C=US, O=ISRG, CN=Root YE (untrusted)
+depth=3: C=US, O=Internet Security Research Group, CN=ISRG Root X2

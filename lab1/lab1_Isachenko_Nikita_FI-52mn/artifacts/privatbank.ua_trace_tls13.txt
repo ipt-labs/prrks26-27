@@ -1,0 +1,623 @@
+# Command: openssl s_client -connect privatbank.ua:443 -servername privatbank.ua -trace </dev/null  (TLS 1.3 default)
+# Date: 2026-12-11 10:50:01 EET
+# OpenSSL 3.6.1 27 Jan 2026 (Library: OpenSSL 3.6.1 27 Jan 2026)
+
+Connecting to 99.83.167.35
+CONNECTED(00000006)
+Sent TLS Record
+Header:
+  Version = TLS 1.0 (0x301)
+  Content Type = Handshake (22)
+  Length = 1539
+    ClientHello, Length=1535
+      client_version=0x303 (TLS 1.2)
+      Random:
+        gmt_unix_time=0xB66A41EF
+        random_bytes (len=28): 4E59D7142648945E2DBAA3E7F92EF19434DA18FA2D333EB27D522C9D
+      session_id (len=32): BA36C8D15227F5AD9E5E3E1D64CFDBB8203855D72F3572875FEA66375CCC9F18
+      cipher_suites (len=60)
+        {0x13, 0x02} TLS_AES_256_GCM_SHA384
+        {0x13, 0x03} TLS_CHACHA20_POLY1305_SHA256
+        {0x13, 0x01} TLS_AES_128_GCM_SHA256
+        {0xC0, 0x2C} TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384
+        {0xC0, 0x30} TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+        {0x00, 0x9F} TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+        {0xCC, 0xA9} TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256
+        {0xCC, 0xA8} TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+        {0xCC, 0xAA} TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+        {0xC0, 0x2B} TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
+        {0xC0, 0x2F} TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+        {0x00, 0x9E} TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+        {0xC0, 0x24} TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384
+        {0xC0, 0x28} TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+        {0x00, 0x6B} TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+        {0xC0, 0x23} TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256
+        {0xC0, 0x27} TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+        {0x00, 0x67} TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+        {0xC0, 0x0A} TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA
+        {0xC0, 0x14} TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+        {0x00, 0x39} TLS_DHE_RSA_WITH_AES_256_CBC_SHA
+        {0xC0, 0x09} TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA
+        {0xC0, 0x13} TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+        {0x00, 0x33} TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+        {0x00, 0x9D} TLS_RSA_WITH_AES_256_GCM_SHA384
+        {0x00, 0x9C} TLS_RSA_WITH_AES_128_GCM_SHA256
+        {0x00, 0x3D} TLS_RSA_WITH_AES_256_CBC_SHA256
+        {0x00, 0x3C} TLS_RSA_WITH_AES_128_CBC_SHA256
+        {0x00, 0x35} TLS_RSA_WITH_AES_256_CBC_SHA
+        {0x00, 0x2F} TLS_RSA_WITH_AES_128_CBC_SHA
+      compression_methods (len=1)
+        No Compression (0x00)
+      extensions, length = 1402
+        extension_type=renegotiate(65281), length=1
+            <EMPTY>
+        extension_type=server_name(0), length=18
+          0000 - 00 10 00 00 0d 70 72 69-76 61 74 62 61 6e 6b   .....privatbank
+          000f - 2e 75 61                                       .ua
+        extension_type=ec_point_formats(11), length=2
+          uncompressed (0)
+        extension_type=supported_groups(10), length=18
+          X25519MLKEM768 (4588)
+          ecdh_x25519 (29)
+          secp256r1 (P-256) (23)
+          ecdh_x448 (30)
+          secp384r1 (P-384) (24)
+          secp521r1 (P-521) (25)
+          ffdhe2048 (256)
+          ffdhe3072 (257)
+        extension_type=session_ticket(35), length=0
+        extension_type=encrypt_then_mac(22), length=0
+        extension_type=extended_master_secret(23), length=0
+        extension_type=signature_algorithms(13), length=54
+          mldsa65 (0x0905)
+          mldsa87 (0x0906)
+          mldsa44 (0x0904)
+          ecdsa_secp256r1_sha256 (0x0403)
+          ecdsa_secp384r1_sha384 (0x0503)
+          ecdsa_secp521r1_sha512 (0x0603)
+          ed25519 (0x0807)
+          ed448 (0x0808)
+          ecdsa_brainpoolP256r1tls13_sha256 (0x081a)
+          ecdsa_brainpoolP384r1tls13_sha384 (0x081b)
+          ecdsa_brainpoolP512r1tls13_sha512 (0x081c)
+          rsa_pss_pss_sha256 (0x0809)
+          rsa_pss_pss_sha384 (0x080a)
+          rsa_pss_pss_sha512 (0x080b)
+          rsa_pss_rsae_sha256 (0x0804)
+          rsa_pss_rsae_sha384 (0x0805)
+          rsa_pss_rsae_sha512 (0x0806)
+          rsa_pkcs1_sha256 (0x0401)
+          rsa_pkcs1_sha384 (0x0501)
+          rsa_pkcs1_sha512 (0x0601)
+          ecdsa_sha224 (0x0303)
+          rsa_pkcs1_sha224 (0x0301)
+          dsa_sha224 (0x0302)
+          dsa_sha256 (0x0402)
+          dsa_sha384 (0x0502)
+          dsa_sha512 (0x0602)
+        extension_type=supported_versions(43), length=5
+          TLS 1.3 (772)
+          TLS 1.2 (771)
+        extension_type=psk_key_exchange_modes(45), length=2
+          psk_dhe_ke (1)
+        extension_type=key_share(51), length=1258
+            NamedGroup: X25519MLKEM768 (4588)
+            key_exchange:  (len=1216): A3C97C36517A8B80BE01925B2952C574F4922BB4A10E6C6F6086481DD0B7EF3B505D582152FA8607E7A8DC038829B7024A576DBD3B50BBE2C84CA4143DD370497A7697E1AB63C4BB9E9A9D9239666EE19D9D9CAFBD6C77F39C818B0714E8B6AF32256D893C0DFF36353D37105494AC138642EE87292F466BAB28C3B9533CE11950B17C2EF478B42C2A93615331777121C12673AD6C6CF0F01C8AAC02705081C94A602C53AA34038B0EE23270B50AFEC1708831429DC51BAFC47F07AA54B4793C34AA20CCC0604F811D29A7CFECE9733903C50F6A678088776096313FDC0E4CF177C707A3CF42C0F0C494FAE5376CC8AEE01B4611B42760133CEABA3E0E0B354A5AC73ED72467CA8BBDE403BAC60EB7A43011AC4145A570C045CE7B33790DA151A449282DD25BF5993C7D408A44147B29268B548330E1D56F3C9171C781002E9A5F7CC6B2E346C749C28DF072747417CCD0895DD17C9EC8473047282BA228516EA00D3363951F2066D4169CE08CC90460377726823EA826C2D124B1AA350B606899F47867397F0D56AA90767120C759EC4A500016C27EA31DD1D8C9BB657B74FB36531A7CAB62C31A701A8CAB058CEAA0D4F4B4DF94163023693E62C8B49C226F214F04320A6BC2281C39880770415A442BCE983580E8AE9CB364B353038C212FB70684FD247FE73CA3804829A7B712A663BCEE2338C9934B97EA0900B64538A03946687ACFB20CFB57ABBA818A30D9976E14AC16209E40F24B4A727F9AF01FDDF891DBB5427F48759809AB6C71965FA66FBCA4AAEC42A73FA7B4E5F96BD40AB57DD051AC39B2F3ABB25E907755C99C98AA9FBD351E70C74548E32CDCE91F72D93FA62865B356863FB89297265972F06CF6609E849C585F788CED50AA6BB0CBF3E41666555DAC5C3444D43E58A195A89066CDC39A584167A63972A833BDD7846F6151858C9648229245C2778827AC27999A2A3B5C0A0B617037B68A1E491250810AD4B575175C5821652E47C13A43A13E5B904372D9096AC5593E829CE0B7CA58318E913566A189A76D929DEBA328F8D6C57B116CAB35AFE26810D3CA19954751C7624F5724C1D1A357DB74019B2553EBAA9F0984C295094C3558AA28357012DB36C9416493F38BE3122A64A7A052468EC2B66490519B850538822473CA97C246B32267C751E1F1BD5FD794BB814409268E5AA51032FC30AF659077984BCEC37F7DD2B754BB4276D7ACEA55319F2CA8F2584AFF319AB4616A013C529E827548611DAFD4284D0B84A49833938807D0C5C6D4479D4CC0B64FA208140B6DB18C9E6C9228A8D5A7AB1B57B686CF50D97447901E5C150517A2C485C64DFD7522C2F31D95A92D6A03951EDB3D5B145336E04680A0812E1481DDB0C67993AB1CC44AFB39AFADC73FD27280D43259A94C6E9BDC8DC6BA5480C7708BD646B1A37C47CB2671C96DE3480AB478CE00D7679B36BC2EFC5D6298CBE09186BC48C5018401678B9BBF8C58F571111F19A117C49C7F803772880EDE250FB3010BC76B79A7F9893C497ED1559C1058969B5334DDA7C366925F3C763FF4013207901B425424D53C230C006855E811966C4AA188B777FB9DF94B261E65235C84979D685E1EC3AC64BA9DB0AEF3335EC032F8A06BB5DA5921411E991FCDA4C74C64D43F82835D2F45B18BA9C05258A91A28A2F1D30C7B7C726CD940B7241CAE0F6AB48D1CB3D0A86CCC72
+            NamedGroup: ecdh_x25519 (29)
+            key_exchange:  (len=32): 5AA59B6BBFAE67484BF57404DBC82DB07701860F6BDEE382A2C18C7E3827331C
+
+Received TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = Handshake (22)
+  Length = 122
+    ServerHello, Length=118
+      server_version=0x303 (TLS 1.2)
+      Random:
+        gmt_unix_time=0x97F56184
+        random_bytes (len=28): 2A7F846C43D3894215BBEC5610BAB9D8447C332A0FE4FF0D3E021743
+      session_id (len=32): BA36C8D15227F5AD9E5E3E1D64CFDBB8203855D72F3572875FEA66375CCC9F18
+      cipher_suite {0x13, 0x01} TLS_AES_128_GCM_SHA256
+      compression_method: No Compression (0x00)
+      extensions, length = 46
+        extension_type=supported_versions(43), length=2
+            TLS 1.3 (772)
+        extension_type=key_share(51), length=36
+            NamedGroup: ecdh_x25519 (29)
+            key_exchange:  (len=32): 45A4A60C15902420E00DA296D6CE462D465F302FFCE37ED338BAE66DBB75D175
+
+Received TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ChangeCipherSpec (20)
+  Length = 1
+    change_cipher_spec (1)
+
+Received TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ApplicationData (23)
+  Length = 27
+  Inner Content Type = Handshake (22)
+    EncryptedExtensions, Length=6
+      extensions, length = 4
+        extension_type=server_name(0), length=0
+
+Received TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ApplicationData (23)
+  Length = 3808
+  Inner Content Type = Handshake (22)
+    Certificate, Length=3787
+      context (len=0): 
+      certificate_list, length=3783
+        ASN.1Cert, length=1472
+------details-----
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            0e:8d:72:6e:0e:f4:dd:fb:09:a2:3d:f2:2e:ff:00:cb
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C = US, O = Amazon, CN = Amazon RSA 2048 M01
+        Validity
+            Not Before: Jan 23 00:00:00 2026 GMT
+            Not After : Feb 20 23:59:59 2027 GMT
+        Subject: CN = pb.ua
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:c4:3f:66:8b:02:5e:ee:5c:fc:6d:07:b2:2e:4e:
+                    19:53:90:26:57:5c:08:f9:7e:03:64:9e:fb:85:a7:
+                    09:9f:3d:7e:18:5a:e8:6a:bd:df:d1:12:99:94:f1:
+                    a2:63:cc:4c:30:69:ff:4f:5a:fc:61:cf:93:b8:5d:
+                    8e:10:1a:cb:21:db:40:90:d8:80:24:57:da:d8:47:
+                    b3:98:45:99:1b:e3:fa:a1:67:64:ba:7c:4d:77:b7:
+                    eb:0e:6d:08:49:33:db:d4:13:d5:83:e6:f6:a4:4c:
+                    5a:3e:0d:80:7f:27:7d:75:49:28:51:45:03:f4:b0:
+                    25:26:33:a5:8a:44:d6:72:44:a5:4a:6b:dd:1c:38:
+                    c2:8c:cd:d4:14:01:47:0a:3f:47:d0:da:11:1a:db:
+                    9a:86:cb:cd:23:33:8d:86:83:7e:c1:db:02:1d:91:
+                    89:3a:69:6c:db:d1:28:66:18:f6:0f:00:21:82:1d:
+                    8b:04:8c:e0:ca:fe:df:dc:5e:2b:79:05:01:49:04:
+                    91:54:8c:d1:91:a2:8b:73:e7:ad:4f:52:1e:60:47:
+                    29:ba:bc:60:a1:6f:b6:c5:8f:75:9e:d8:d7:c5:17:
+                    67:b7:80:f8:51:19:79:20:41:01:04:be:cd:42:57:
+                    c1:57:99:d1:43:7b:3c:9f:93:90:61:07:8e:ee:e4:
+                    c5:0f
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Authority Key Identifier: 
+                81:B8:0E:63:8A:89:12:18:E5:FA:3B:3B:50:95:9F:E6:E5:90:13:85
+            X509v3 Subject Key Identifier: 
+                9F:79:CA:00:F3:44:36:60:0A:7F:25:90:54:72:45:B9:40:69:6E:CF
+            X509v3 Subject Alternative Name: 
+                DNS:pb.ua, DNS:privatbank.ua
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+            X509v3 Key Usage: critical
+                Digital Signature, Key Encipherment
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crl.r2m01.amazontrust.com/r2m01.crl
+
+            Authority Information Access: 
+                OCSP - URI:http://ocsp.r2m01.amazontrust.com
+                CA Issuers - URI:http://crt.r2m01.amazontrust.com/r2m01.cer
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 4C:63:DC:98:E5:9C:1D:AB:88:F6:1E:8A:3D:DE:AE:8F:
+                                AB:44:A3:37:7B:5F:9B:94:C3:FB:A1:9C:FC:C1:BE:26
+                    Timestamp : Jan 23 00:20:56.443 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:46:02:21:00:D8:86:6F:CB:9B:A7:EC:A5:40:B7:D3:
+                                8B:00:A9:4A:E5:49:5E:59:5B:0B:2A:19:92:44:87:EA:
+                                65:8B:D8:2D:C1:02:21:00:BB:79:EA:C7:3E:49:D2:D6:
+                                C3:5E:86:66:14:BD:B0:4B:60:BE:D9:A5:05:72:FC:15:
+                                87:D5:7E:D7:AD:A4:2C:3E
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 1C:9F:68:2C:E9:FA:F0:45:69:50:F8:1B:96:8A:87:DD:
+                                DB:32:10:D8:4C:E6:C8:B2:E3:82:52:4A:C4:CF:59:9F
+                    Timestamp : Jan 23 00:20:56.366 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:20:36:7A:50:86:5F:F9:E4:FE:1B:59:36:C2:
+                                AF:B4:FB:FC:0A:D6:8F:94:D4:FA:50:88:D1:FA:9D:A9:
+                                DC:D2:76:48:02:21:00:B1:49:EF:DB:A7:4C:98:05:F4:
+                                AC:A2:BA:42:EA:70:2D:E4:48:84:EB:B9:C5:79:1C:B5:
+                                D0:5E:68:B6:15:42:AC
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 60:4C:9A:AF:7A:7F:77:5F:01:D4:06:FC:92:0D:C8:99:
+                                EB:0B:1C:7D:F8:C9:52:1B:FA:FA:17:77:3B:97:8B:C9
+                    Timestamp : Jan 23 00:20:56.615 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:21:00:86:E1:21:EF:5B:67:5E:76:87:A3:BA:
+                                5A:82:4A:B3:A7:B6:36:AE:03:BE:42:80:28:88:F7:BF:
+                                A7:35:C3:1E:19:02:20:55:24:8B:74:68:C5:23:55:24:
+                                14:8A:DC:6E:E4:30:26:99:3A:C4:70:E2:12:03:1E:12:
+                                74:7E:3C:EC:83:7E:1F
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        e2:62:21:dc:0d:55:d1:94:04:b9:06:7d:e0:32:02:00:52:2c:
+        24:ab:8b:1c:e1:54:dc:c2:32:90:f8:6f:c2:85:cb:ae:29:74:
+        06:46:21:a8:d7:d3:c7:89:bf:89:39:63:19:ea:89:3e:d2:99:
+        f5:f5:4b:55:3d:07:ed:ce:dd:4b:c3:d5:dd:9a:b9:f0:a4:ee:
+        da:1c:b6:ab:68:14:ac:95:77:6f:56:21:5e:0b:45:b1:f9:d2:
+        de:fb:70:2a:28:78:3d:88:bd:6f:a4:d8:ee:46:d8:05:d5:3d:
+        66:df:d6:7c:cb:90:55:68:09:68:27:fa:42:8c:8d:43:26:a3:
+        d4:25:46:ee:c5:81:0a:38:d6:a8:9a:42:f1:0e:d4:4c:68:45:
+        49:e7:ed:37:7a:35:68:4e:35:3a:b6:ed:a3:f2:00:51:b2:c5:
+        ed:e9:66:c8:df:94:1a:b7:58:10:d2:96:11:12:e8:c9:a5:bf:
+        89:8d:3e:ef:4b:15:94:e5:1f:ef:fc:5b:9b:39:d9:f4:e9:4c:
+        32:31:92:d8:5d:6d:12:9a:23:02:94:cf:05:9d:0a:5b:85:72:
+        bd:5f:a3:d9:6c:5a:7e:8e:2d:50:bf:4a:e6:2b:41:a0:f8:2e:
+        1c:28:18:71:73:f0:c9:cb:8b:15:24:fd:f1:56:6e:e2:a5:b1:
+        98:88:71:fa
+-----BEGIN CERTIFICATE-----
+MIIFvDCCBKSgAwIBAgIQDo1ybg703fsJoj3yLv8AyzANBgkqhkiG9w0BAQsFADA8
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRwwGgYDVQQDExNBbWF6b24g
+UlNBIDIwNDggTTAxMB4XDTI2MDEyMzAwMDAwMFoXDTI3MDIyMDIzNTk1OVowEDEO
+MAwGA1UEAxMFcGIudWEwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDE
+P2aLAl7uXPxtB7IuThlTkCZXXAj5fgNknvuFpwmfPX4YWuhqvd/REpmU8aJjzEww
+af9PWvxhz5O4XY4QGssh20CQ2IAkV9rYR7OYRZkb4/qhZ2S6fE13t+sObQhJM9vU
+E9WD5vakTFo+DYB/J311SShRRQP0sCUmM6WKRNZyRKVKa90cOMKMzdQUAUcKP0fQ
+2hEa25qGy80jM42Gg37B2wIdkYk6aWzb0ShmGPYPACGCHYsEjODK/t/cXit5BQFJ
+BJFUjNGRootz561PUh5gRym6vGChb7bFj3We2NfFF2e3gPhRGXkgQQEEvs1CV8FX
+mdFDezyfk5BhB47u5MUPAgMBAAGjggLkMIIC4DAfBgNVHSMEGDAWgBSBuA5jiokS
+GOX6OztQlZ/m5ZAThTAdBgNVHQ4EFgQUn3nKAPNENmAKfyWQVHJFuUBpbs8wHwYD
+VR0RBBgwFoIFcGIudWGCDXByaXZhdGJhbmsudWEwEwYDVR0gBAwwCjAIBgZngQwB
+AgEwDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMDsGA1UdHwQ0
+MDIwMKAuoCyGKmh0dHA6Ly9jcmwucjJtMDEuYW1hem9udHJ1c3QuY29tL3IybTAx
+LmNybDB1BggrBgEFBQcBAQRpMGcwLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwLnIy
+bTAxLmFtYXpvbnRydXN0LmNvbTA2BggrBgEFBQcwAoYqaHR0cDovL2NydC5yMm0w
+MS5hbWF6b250cnVzdC5jb20vcjJtMDEuY2VyMAwGA1UdEwEB/wQCMAAwggF/Bgor
+BgEEAdZ5AgQCBIIBbwSCAWsBaQB3AExj3JjlnB2riPYeij3ero+rRKM3e1+blMP7
+oZz8wb4mAAABm+g5u/sAAAQDAEgwRgIhANiGb8ubp+ylQLfTiwCpSuVJXllbCyoZ
+kkSH6mWL2C3BAiEAu3nqxz5J0tbDXoZmFL2wS2C+2aUFcvwVh9V+162kLD4AdgAc
+n2gs6frwRWlQ+BuWiofd2zIQ2EzmyLLjglJKxM9ZnwAAAZvoObuuAAAEAwBHMEUC
+IDZ6UIZf+eT+G1k2wq+0+/wK1o+U1PpQiNH6nanc0nZIAiEAsUnv26dMmAX0rKK6
+QupwLeRIhOu5xXkctdBeaLYVQqwAdgBgTJqven93XwHUBvySDciZ6wscffjJUhv6
++hd3O5eLyQAAAZvoObynAAAEAwBHMEUCIQCG4SHvW2dedoejulqCSrOntjauA75C
+gCiI97+nNcMeGQIgVSSLdGjFI1UkFIrcbuQwJpk6xHDiEgMeEnR+POyDfh8wDQYJ
+KoZIhvcNAQELBQADggEBAOJiIdwNVdGUBLkGfeAyAgBSLCSrixzhVNzCMpD4b8KF
+y64pdAZGIajX08eJv4k5YxnqiT7SmfX1S1U9B+3O3UvD1d2aufCk7toctqtoFKyV
+d29WIV4LRbH50t77cCooeD2IvW+k2O5G2AXVPWbf1nzLkFVoCWgn+kKMjUMmo9Ql
+Ru7FgQo41qiaQvEO1ExoRUnn7Td6NWhONTq27aPyAFGyxe3pZsjflBq3WBDSlhES
+6Mmlv4mNPu9LFZTlH+/8W5s52fTpTDIxkthdbRKaIwKUzwWdCluFcr1fo9lsWn6O
+LVC/SuYrQaD4LhwoGHFz8MnLixUk/fFWbuKlsZiIcfo=
+-----END CERTIFICATE-----
+------------------
+        No extensions
+        ASN.1Cert, length=1122
+------details-----
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            07:73:12:38:0b:9d:66:88:a3:3b:1e:d9:bf:9c:cd:a6:8e:0e:0f
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C = US, O = Amazon, CN = Amazon Root CA 1
+        Validity
+            Not Before: Aug 23 22:21:28 2022 GMT
+            Not After : Aug 23 22:21:28 2030 GMT
+        Subject: C = US, O = Amazon, CN = Amazon RSA 2048 M01
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:eb:71:2c:a9:cb:1f:88:28:92:32:30:af:8a:57:
+                    0f:78:b7:37:25:95:55:87:ac:67:5c:97:d3:22:c8:
+                    da:a2:14:67:6b:7c:f0:67:da:e2:03:2a:b3:56:12:
+                    5d:c6:b5:47:f9:67:08:a7:93:7a:95:92:18:0f:b4:
+                    f9:f9:10:36:9a:7f:2f:80:b6:4f:ba:13:4e:c7:5d:
+                    53:1e:e0:dd:96:33:07:20:d3:96:bc:12:e4:74:50:
+                    42:a1:05:13:73:b5:4f:9b:44:24:fe:2d:7f:ed:bc:
+                    22:85:ec:36:21:33:97:75:06:ce:27:18:82:dc:e3:
+                    d9:c5:82:07:8d:5e:26:01:26:26:67:1f:d9:3f:13:
+                    cf:32:ba:6b:ad:78:64:fc:aa:ff:0e:02:3c:07:df:
+                    9c:05:78:72:8c:fd:ea:75:b7:03:28:84:da:e8:6e:
+                    07:8c:d0:50:85:ef:81:54:b2:71:6e:ec:6d:62:ef:
+                    8f:94:c3:5e:e9:c4:a4:d0:91:c0:2e:24:91:98:ca:
+                    ee:ba:25:8e:d4:f6:71:b6:fb:5b:6b:38:06:48:37:
+                    47:8d:86:dc:f2:ea:06:fb:76:37:7d:9e:ff:42:4e:
+                    4d:58:82:93:cf:e2:71:c2:78:b1:7a:ab:4b:5b:94:
+                    37:88:81:e4:d9:af:24:ae:f8:72:c5:65:fb:4b:b4:
+                    51:e7
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints: critical
+                CA:TRUE, pathlen:0
+            X509v3 Key Usage: critical
+                Digital Signature, Certificate Sign, CRL Sign
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication, TLS Web Client Authentication
+            X509v3 Subject Key Identifier: 
+                81:B8:0E:63:8A:89:12:18:E5:FA:3B:3B:50:95:9F:E6:E5:90:13:85
+            X509v3 Authority Key Identifier: 
+                84:18:CC:85:34:EC:BC:0C:94:94:2E:08:59:9C:C7:B2:10:4E:0A:08
+            Authority Information Access: 
+                OCSP - URI:http://ocsp.rootca1.amazontrust.com
+                CA Issuers - URI:http://crt.rootca1.amazontrust.com/rootca1.cer
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crl.rootca1.amazontrust.com/rootca1.crl
+
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        ad:00:de:02:05:23:2e:06:32:62:b4:6b:b1:94:16:e4:11:40:
+        de:2b:fa:59:c1:35:ef:e0:aa:8f:2b:41:b9:d1:f3:87:39:00:
+        1d:f2:3d:b5:a7:47:0c:06:06:c6:91:f3:07:57:02:d4:ed:bd:
+        17:c1:90:9a:bf:48:75:a2:07:4f:30:dd:4a:6a:42:b5:0d:3d:
+        15:c0:0f:fe:84:5b:c6:3c:99:cc:57:52:b1:d8:6e:12:d5:96:
+        92:93:4b:94:e5:07:e8:89:82:08:6a:7a:34:d4:9e:64:e1:3d:
+        87:6a:92:90:9a:63:a1:4b:f8:8f:b6:ea:34:d3:05:be:20:c2:
+        de:06:e2:8c:9f:73:8b:9f:4d:39:85:ca:ce:19:36:9d:85:c9:
+        9e:c9:f8:50:3f:b6:7e:88:a1:ef:ca:84:06:8b:50:b4:0a:5c:
+        a6:1c:44:f1:fd:c8:61:40:60:f2:61:25:aa:07:f4:c7:c2:73:
+        75:e4:0c:0b:42:8d:04:e5:5f:44:48:99:5b:7b:89:81:96:a7:
+        88:9d:4b:0d:62:e8:04:c4:d7:fe:b4:e8:b2:6d:ca:ec:c0:1c:
+        bc:38:5b:1d:df:85:ce:5b:7a:e3:49:4b:6c:b9:a7:dd:f4:05:
+        b2:49:ad:e1:c5:14:6b:c2:cc:eb:cd:7f:d6:58:69:ba:c3:20:
+        7e:7f:b0:b8
+-----BEGIN CERTIFICATE-----
+MIIEXjCCA0agAwIBAgITB3MSOAudZoijOx7Zv5zNpo4ODzANBgkqhkiG9w0BAQsF
+ADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6
+b24gUm9vdCBDQSAxMB4XDTIyMDgyMzIyMjEyOFoXDTMwMDgyMzIyMjEyOFowPDEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEcMBoGA1UEAxMTQW1hem9uIFJT
+QSAyMDQ4IE0wMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAOtxLKnL
+H4gokjIwr4pXD3i3NyWVVYesZ1yX0yLI2qIUZ2t88Gfa4gMqs1YSXca1R/lnCKeT
+epWSGA+0+fkQNpp/L4C2T7oTTsddUx7g3ZYzByDTlrwS5HRQQqEFE3O1T5tEJP4t
+f+28IoXsNiEzl3UGzicYgtzj2cWCB41eJgEmJmcf2T8TzzK6a614ZPyq/w4CPAff
+nAV4coz96nW3AyiE2uhuB4zQUIXvgVSycW7sbWLvj5TDXunEpNCRwC4kkZjK7rol
+jtT2cbb7W2s4Bkg3R42G3PLqBvt2N32e/0JOTViCk8/iccJ4sXqrS1uUN4iB5Nmv
+JK74csVl+0u0UecCAwEAAaOCAVowggFWMBIGA1UdEwEB/wQIMAYBAf8CAQAwDgYD
+VR0PAQH/BAQDAgGGMB0GA1UdJQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjAdBgNV
+HQ4EFgQUgbgOY4qJEhjl+js7UJWf5uWQE4UwHwYDVR0jBBgwFoAUhBjMhTTsvAyU
+lC4IWZzHshBOCggwewYIKwYBBQUHAQEEbzBtMC8GCCsGAQUFBzABhiNodHRwOi8v
+b2NzcC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbTA6BggrBgEFBQcwAoYuaHR0cDov
+L2NydC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbS9yb290Y2ExLmNlcjA/BgNVHR8E
+ODA2MDSgMqAwhi5odHRwOi8vY3JsLnJvb3RjYTEuYW1hem9udHJ1c3QuY29tL3Jv
+b3RjYTEuY3JsMBMGA1UdIAQMMAowCAYGZ4EMAQIBMA0GCSqGSIb3DQEBCwUAA4IB
+AQCtAN4CBSMuBjJitGuxlBbkEUDeK/pZwTXv4KqPK0G50fOHOQAd8j21p0cMBgbG
+kfMHVwLU7b0XwZCav0h1ogdPMN1KakK1DT0VwA/+hFvGPJnMV1Kx2G4S1ZaSk0uU
+5QfoiYIIano01J5k4T2HapKQmmOhS/iPtuo00wW+IMLeBuKMn3OLn005hcrOGTad
+hcmeyfhQP7Z+iKHvyoQGi1C0ClymHETx/chhQGDyYSWqB/THwnN15AwLQo0E5V9E
+SJlbe4mBlqeInUsNYugExNf+tOiybcrswBy8OFsd34XOW3rjSUtsuafd9AWySa3h
+xRRrwszrzX/WWGm6wyB+f7C4
+-----END CERTIFICATE-----
+------------------
+        No extensions
+        ASN.1Cert, length=1174
+------details-----
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            06:7f:94:4a:2a:27:cd:f3:fa:c2:ae:2b:01:f9:08:ee:b9:c4:c6
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C = US, ST = Arizona, L = Scottsdale, O = "Starfield Technologies, Inc.", CN = Starfield Services Root Certificate Authority - G2
+        Validity
+            Not Before: May 25 12:00:00 2015 GMT
+            Not After : Dec 31 01:00:00 2037 GMT
+        Subject: C = US, O = Amazon, CN = Amazon Root CA 1
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:b2:78:80:71:ca:78:d5:e3:71:af:47:80:50:74:
+                    7d:6e:d8:d7:88:76:f4:99:68:f7:58:21:60:f9:74:
+                    84:01:2f:ac:02:2d:86:d3:a0:43:7a:4e:b2:a4:d0:
+                    36:ba:01:be:8d:db:48:c8:07:17:36:4c:f4:ee:88:
+                    23:c7:3e:eb:37:f5:b5:19:f8:49:68:b0:de:d7:b9:
+                    76:38:1d:61:9e:a4:fe:82:36:a5:e5:4a:56:e4:45:
+                    e1:f9:fd:b4:16:fa:74:da:9c:9b:35:39:2f:fa:b0:
+                    20:50:06:6c:7a:d0:80:b2:a6:f9:af:ec:47:19:8f:
+                    50:38:07:dc:a2:87:39:58:f8:ba:d5:a9:f9:48:67:
+                    30:96:ee:94:78:5e:6f:89:a3:51:c0:30:86:66:a1:
+                    45:66:ba:54:eb:a3:c3:91:f9:48:dc:ff:d1:e8:30:
+                    2d:7d:2d:74:70:35:d7:88:24:f7:9e:c4:59:6e:bb:
+                    73:87:17:f2:32:46:28:b8:43:fa:b7:1d:aa:ca:b4:
+                    f2:9f:24:0e:2d:4b:f7:71:5c:5e:69:ff:ea:95:02:
+                    cb:38:8a:ae:50:38:6f:db:fb:2d:62:1b:c5:c7:1e:
+                    54:e1:77:e0:67:c8:0f:9c:87:23:d6:3f:40:20:7f:
+                    20:80:c4:80:4c:3e:3b:24:26:8e:04:ae:6c:9a:c8:
+                    aa:0d
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints: critical
+                CA:TRUE
+            X509v3 Key Usage: critical
+                Digital Signature, Certificate Sign, CRL Sign
+            X509v3 Subject Key Identifier: 
+                84:18:CC:85:34:EC:BC:0C:94:94:2E:08:59:9C:C7:B2:10:4E:0A:08
+            X509v3 Authority Key Identifier: 
+                9C:5F:00:DF:AA:01:D7:30:2B:38:88:A2:B8:6D:4A:9C:F2:11:91:83
+            Authority Information Access: 
+                OCSP - URI:http://ocsp.rootg2.amazontrust.com
+                CA Issuers - URI:http://crt.rootg2.amazontrust.com/rootg2.cer
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crdepth=2 C=US, O=Amazon, CN=Amazon Root CA 1
+verify return:1
+depth=1 C=US, O=Amazon, CN=Amazon RSA 2048 M01
+verify return:1
+depth=0 CN=pb.ua
+verify return:1
+l.rootg2.amazontrust.com/rootg2.crl
+
+            X509v3 Certificate Policies: 
+                Policy: X509v3 Any Policy
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        62:37:42:5c:bc:10:b5:3e:8b:2c:e9:0c:9b:6c:45:e2:07:00:
+        7a:f9:c5:58:0b:b9:08:8c:3e:ed:b3:25:3c:b5:6f:50:e4:cd:
+        35:6a:a7:93:34:96:32:21:a9:48:44:ab:9c:ed:3d:b4:aa:73:
+        6d:e4:7f:16:80:89:6c:cf:28:03:18:83:47:79:a3:10:7e:30:
+        5b:ac:3b:b0:60:e0:77:d4:08:a6:e1:1d:7c:5e:c0:bb:f9:9a:
+        7b:22:9d:a7:00:09:7e:ac:46:17:83:dc:9c:26:57:99:30:39:
+        62:96:8f:ed:da:de:aa:c5:cc:1b:3e:ca:43:68:6c:57:16:bc:
+        d5:0e:20:2e:fe:ff:c2:6a:5d:2e:a0:4a:6d:14:58:87:94:e6:
+        39:31:5f:7c:73:cb:90:88:6a:84:11:96:27:a6:ed:d9:81:46:
+        a6:7e:a3:72:00:0a:52:3e:83:88:07:63:77:89:69:17:0f:39:
+        85:d2:ab:08:45:4d:d0:51:3a:fd:5d:5d:37:64:4c:7e:30:b2:
+        55:24:42:9d:36:b0:5d:9c:17:81:61:f1:ca:f9:10:02:24:ab:
+        eb:0d:74:91:8d:7b:45:29:50:39:88:b2:a6:89:35:25:1e:14:
+        6a:47:23:31:2f:5c:9a:fa:ad:9a:0e:62:51:a4:2a:a9:c4:f9:
+        34:9d:21:18
+-----BEGIN CERTIFICATE-----
+MIIEkjCCA3qgAwIBAgITBn+USionzfP6wq4rAfkI7rnExjANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALJ4gHHKeNXj
+ca9HgFB0fW7Y14h29Jlo91ghYPl0hAEvrAIthtOgQ3pOsqTQNroBvo3bSMgHFzZM
+9O6II8c+6zf1tRn4SWiw3te5djgdYZ6k/oI2peVKVuRF4fn9tBb6dNqcmzU5L/qw
+IFAGbHrQgLKm+a/sRxmPUDgH3KKHOVj4utWp+UhnMJbulHheb4mjUcAwhmahRWa6
+VOujw5H5SNz/0egwLX0tdHA114gk957EWW67c4cX8jJGKLhD+rcdqsq08p8kDi1L
+93FcXmn/6pUCyziKrlA4b9v7LWIbxcceVOF34GfID5yHI9Y/QCB/IIDEgEw+OyQm
+jgSubJrIqg0CAwEAAaOCATEwggEtMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/
+BAQDAgGGMB0GA1UdDgQWBBSEGMyFNOy8DJSULghZnMeyEE4KCDAfBgNVHSMEGDAW
+gBScXwDfqgHXMCs4iKK4bUqc8hGRgzB4BggrBgEFBQcBAQRsMGowLgYIKwYBBQUH
+MAGGImh0dHA6Ly9vY3NwLnJvb3RnMi5hbWF6b250cnVzdC5jb20wOAYIKwYBBQUH
+MAKGLGh0dHA6Ly9jcnQucm9vdGcyLmFtYXpvbnRydXN0LmNvbS9yb290ZzIuY2Vy
+MD0GA1UdHwQ2MDQwMqAwoC6GLGh0dHA6Ly9jcmwucm9vdGcyLmFtYXpvbnRydXN0
+LmNvbS9yb290ZzIuY3JsMBEGA1UdIAQKMAgwBgYEVR0gADANBgkqhkiG9w0BAQsF
+AAOCAQEAYjdCXLwQtT6LLOkMm2xF4gcAevnFWAu5CIw+7bMlPLVvUOTNNWqnkzSW
+MiGpSESrnO09tKpzbeR/FoCJbM8oAxiDR3mjEH4wW6w7sGDgd9QIpuEdfF7Au/ma
+eyKdpwAJfqxGF4PcnCZXmTA5YpaP7dreqsXMGz7KQ2hsVxa81Q4gLv7/wmpdLqBK
+bRRYh5TmOTFffHPLkIhqhBGWJ6bt2YFGpn6jcgAKUj6DiAdjd4lpFw85hdKrCEVN
+0FE6/V1dN2RMfjCyVSRCnTawXZwXgWHxyvkQAiSr6w10kY17RSlQOYiypok1JR4U
+akcjMS9cmvqtmg5iUaQqqcT5NJ0hGA==
+-----END CERTIFICATE-----
+------------------
+        No extensions
+
+Received TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ApplicationData (23)
+  Length = 281
+  Inner Content Type = Handshake (22)
+    CertificateVerify, Length=260
+      Signature Algorithm: rsa_pss_rsae_sha256 (0x0804)
+      Signature (len=256): AE11707C3EE8B4F72599F88B9CF51E73AF4520145AD896FB4FB59EEA660C861C15199540B5209A8186B9E1146D961177F7A71BC45460BAF181EFCB064C66882E62EDF257A8EE8E9EA0D0BFCC5509ABCFB213499121685799CEB8C2D88822891AF56211ECE75998BF73BC3AF78E614B00A407170CED86E40846395AEBEB7D6EBFBCC79978144C99DA29249C05B0E5FCCF71D22F7166E1DE9B9413F4700A8506E744A0B3DEC8AC194B52D75F371D44EE3513CAC02EC76BB909F56B85166AC3FFAA2EC371025C957DB4A938D1BCE44E6D519647B1B806326D37DC7DA9CD261924A7A263AF4BA003586CA36F461FF8933F442DF24F5C09A93358F5912AF3689E4826
+
+Received TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ApplicationData (23)
+  Length = 53
+  Inner Content Type = Handshake (22)
+    Finished, Length=32
+      verify_data (len=32): 2ECF9A28F4E54ADEB70389C2A5B5E53E27B1A77BE4D3F1B737B6949543E00782
+
+Sent TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ChangeCipherSpec (20)
+  Length = 1
+    change_cipher_spec (1)
+
+Sent TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ApplicationData (23)
+  Length = 53
+  Inner Content Type = Handshake (22)
+    Finished, Length=32
+      verify_data (len=32): 6F682E125337F1FC058B4101089CC936F5CD21285E079A4D4E832A696B55FC74
+
+---
+Certificate chain
+ 0 s:CN=pb.ua
+   i:C=US, O=Amazon, CN=Amazon RSA 2048 M01
+   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Jan 23 00:00:00 2026 GMT; NotAfter: Feb 20 23:59:59 2027 GMT
+ 1 s:C=US, O=Amazon, CN=Amazon RSA 2048 M01
+   i:C=US, O=Amazon, CN=Amazon Root CA 1
+   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Aug 23 22:21:28 2022 GMT; NotAfter: Aug 23 22:21:28 2030 GMT
+ 2 s:C=US, O=Amazon, CN=Amazon Root CA 1
+   i:C=US, ST=Arizona, L=Scottsdale, O=Starfield Technologies, Inc., CN=Starfield Services Root Certificate Authority - G2
+   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: May 25 12:00:00 2015 GMT; NotAfter: Dec 31 01:00:00 2037 GMT
+---
+Server certificate
+-----BEGIN CERTIFICATE-----
+MIIFvDCCBKSgAwIBAgIQDo1ybg703fsJoj3yLv8AyzANBgkqhkiG9w0BAQsFADA8
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRwwGgYDVQQDExNBbWF6b24g
+UlNBIDIwNDggTTAxMB4XDTI2MDEyMzAwMDAwMFoXDTI3MDIyMDIzNTk1OVowEDEO
+MAwGA1UEAxMFcGIudWEwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDE
+P2aLAl7uXPxtB7IuThlTkCZXXAj5fgNknvuFpwmfPX4YWuhqvd/REpmU8aJjzEww
+af9PWvxhz5O4XY4QGssh20CQ2IAkV9rYR7OYRZkb4/qhZ2S6fE13t+sObQhJM9vU
+E9WD5vakTFo+DYB/J311SShRRQP0sCUmM6WKRNZyRKVKa90cOMKMzdQUAUcKP0fQ
+2hEa25qGy80jM42Gg37B2wIdkYk6aWzb0ShmGPYPACGCHYsEjODK/t/cXit5BQFJ
+BJFUjNGRootz561PUh5gRym6vGChb7bFj3We2NfFF2e3gPhRGXkgQQEEvs1CV8FX
+mdFDezyfk5BhB47u5MUPAgMBAAGjggLkMIIC4DAfBgNVHSMEGDAWgBSBuA5jiokS
+GOX6OztQlZ/m5ZAThTAdBgNVHQ4EFgQUn3nKAPNENmAKfyWQVHJFuUBpbs8wHwYD
+VR0RBBgwFoIFcGIudWGCDXByaXZhdGJhbmsudWEwEwYDVR0gBAwwCjAIBgZngQwB
+AgEwDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMDsGA1UdHwQ0
+MDIwMKAuoCyGKmh0dHA6Ly9jcmwucjJtMDEuYW1hem9udHJ1c3QuY29tL3IybTAx
+LmNybDB1BggrBgEFBQcBAQRpMGcwLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwLnIy
+bTAxLmFtYXpvbnRydXN0LmNvbTA2BggrBgEFBQcwAoYqaHR0cDovL2NydC5yMm0w
+MS5hbWF6b250cnVzdC5jb20vcjJtMDEuY2VyMAwGA1UdEwEB/wQCMAAwggF/Bgor
+BgEEAdZ5AgQCBIIBbwSCAWsBaQB3AExj3JjlnB2riPYeij3ero+rRKM3e1+blMP7
+oZz8wb4mAAABm+g5u/sAAAQDAEgwRgIhANiGb8ubp+ylQLfTiwCpSuVJXllbCyoZ
+kkSH6mWL2C3BAiEAu3nqxz5J0tbDXoZmFL2wS2C+2aUFcvwVh9V+162kLD4AdgAc
+n2gs6frwRWlQ+BuWiofd2zIQ2EzmyLLjglJKxM9ZnwAAAZvoObuuAAAEAwBHMEUC
+IDZ6UIZf+eT+G1k2wq+0+/wK1o+U1PpQiNH6nanc0nZIAiEAsUnv26dMmAX0rKK6
+QupwLeRIhOu5xXkctdBeaLYVQqwAdgBgTJqven93XwHUBvySDciZ6wscffjJUhv6
++hd3O5eLyQAAAZvoObynAAAEAwBHMEUCIQCG4SHvW2dedoejulqCSrOntjauA75C
+gCiI97+nNcMeGQIgVSSLdGjFI1UkFIrcbuQwJpk6xHDiEgMeEnR+POyDfh8wDQYJ
+KoZIhvcNAQELBQADggEBAOJiIdwNVdGUBLkGfeAyAgBSLCSrixzhVNzCMpD4b8KF
+y64pdAZGIajX08eJv4k5YxnqiT7SmfX1S1U9B+3O3UvD1d2aufCk7toctqtoFKyV
+d29WIV4LRbH50t77cCooeD2IvW+k2O5G2AXVPWbf1nzLkFVoCWgn+kKMjUMmo9Ql
+Ru7FgQo41qiaQvEO1ExoRUnn7Td6NWhONTq27aPyAFGyxe3pZsjflBq3WBDSlhES
+6Mmlv4mNPu9LFZTlH+/8W5s52fTpTDIxkthdbRKaIwKUzwWdCluFcr1fo9lsWn6O
+LVC/SuYrQaD4LhwoGHFz8MnLixUk/fFWbuKlsZiIcfo=
+-----END CERTIFICATE-----
+subject=CN=pb.ua
+issuer=C=US, O=Amazon, CN=Amazon RSA 2048 M01
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: rsa_pss_rsae_sha256
+Peer Temp Key: X25519, 253 bits
+---
+SSL handshake has read 4322 bytes and written 1608 bytes
+Verification: OK
+---
+New, TLSv1.3, Cipher is TLS_AES_128_GCM_SHA256
+Protocol: TLSv1.3
+Server public key is 2048 bit
+This TLS version forbids renegotiation.
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 0 (ok)
+---
+DONE
+Sent TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ApplicationData (23)
+  Length = 19
+  Inner Content Type = Alert (21)
+    Level=warning(1), description=close notify(0)
+
