@@ -1,0 +1,81 @@
+# Command: openssl x509 -in www.google.com_chain_0.pem -noout -text
+# Date: 2026-12-11 10:50:00 EET
+# OpenSSL 3.6.1 27 Jan 2026 (Library: OpenSSL 3.6.1 27 Jan 2026)
+
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            fc:6b:3a:84:07:db:08:9f:10:d8:e3:0c:39:7b:3e:52
+        Signature Algorithm: ecdsa-with-SHA256
+        Issuer: C=US, O=Google Trust Services, CN=WE2
+        Validity
+            Not Before: Nov 30 08:37:10 2026 GMT
+            Not After : Feb 22 08:37:09 2027 GMT
+        Subject: CN=www.google.com
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit)
+                pub:
+                    04:b6:a3:78:78:9e:6c:6c:9f:00:47:b0:4e:5b:0c:
+                    fc:73:1c:d7:22:b7:28:40:c8:8c:59:d1:50:65:ce:
+                    ce:26:a7:8f:b4:c0:89:1b:b2:6d:3a:e6:97:83:e8:
+                    40:36:cd:c2:03:b6:fe:ac:07:34:26:01:3c:e2:58:
+                    95:28:f6:f8:a9
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Digital Signature
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                43:96:72:7A:57:3B:0A:44:3D:F0:1A:23:3C:95:20:62:54:E0:B8:EF
+            X509v3 Authority Key Identifier: 
+                75:BE:C4:77:AE:89:F6:44:37:7D:CF:B1:68:1F:1D:1A:EB:DC:34:59
+            Authority Information Access: 
+                CA Issuers - URI:http://i.pki.goog/we2.crt
+            X509v3 Subject Alternative Name: 
+                DNS:www.google.com
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://c.pki.goog/we2/xuzt3PU9F_w.crl
+
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : ED:DA:EB:81:5C:63:21:34:49:B4:7B:E5:07:79:05:AB:
+                                D0:D9:31:47:C2:7A:C5:14:6B:3B:C5:8E:43:E9:B6:C7
+                    Timestamp : Nov 30 09:37:11.813 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:20:1D:90:97:81:3D:10:C6:16:2A:A7:FD:42:
+                                0B:E7:A9:77:59:DD:A6:33:F1:40:7C:C6:FE:4C:1B:64:
+                                52:EB:7A:43:02:21:00:AC:5C:A2:B8:36:BC:7C:E7:54:
+                                80:5C:EB:07:21:ED:4C:02:1A:E5:05:C2:3C:68:CF:7A:
+                                1A:22:19:6D:18:CD:62
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 8E:CA:47:0B:AC:DE:6A:F3:A2:06:B0:A4:7A:84:B7:46:
+                                FE:1F:C6:BF:95:3E:25:E6:9B:4E:E4:02:48:F3:C6:E8
+                    Timestamp : Nov 30 09:37:11.924 2026 GMT
+                    Extensions: 00:00:05:00:5C:8E:2E:1C
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:20:3C:15:F1:25:8C:42:A6:AA:64:FA:16:E8:
+                                A9:4F:F1:B2:5C:85:E3:71:82:35:12:F1:5A:8B:80:4E:
+                                BD:66:EB:A4:02:21:00:BF:E5:84:DE:B2:81:9E:37:B4:
+                                9D:1E:2A:12:48:44:EA:6C:F1:B4:54:81:A6:6F:D8:28:
+                                9B:4A:A2:A6:B4:2B:8D
+    Signature Algorithm: ecdsa-with-SHA256
+    Signature Value:
+        30:45:02:21:00:f5:92:4e:8d:65:02:2c:16:8e:20:e2:a6:db:
+        c1:c3:96:f1:bc:c0:2c:20:14:27:64:12:2b:06:9c:51:48:90:
+        e5:02:20:4b:f9:09:04:bb:b7:13:56:60:bb:fb:4b:b2:1a:d5:
+        c1:c4:85:8b:20:bb:95:6d:01:e1:2c:be:19:3a:f7:6a:e4
+
+# fingerprint
+sha256 Fingerprint=5C:8C:24:2E:8D:54:06:C1:59:C8:10:6A:4D:B0:D5:A8:46:63:7B:52:8A:75:A7:56:4F:0E:70:52:84:80:3D:BB

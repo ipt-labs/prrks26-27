@@ -1,0 +1,117 @@
+# Command: openssl x509 -in privatbank.ua_chain_0.pem -noout -text
+# Date: 2026-12-11 10:50:01 EET
+# OpenSSL 3.6.1 27 Jan 2026 (Library: OpenSSL 3.6.1 27 Jan 2026)
+
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            0e:8d:72:6e:0e:f4:dd:fb:09:a2:3d:f2:2e:ff:00:cb
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=US, O=Amazon, CN=Amazon RSA 2048 M01
+        Validity
+            Not Before: Jan 23 00:00:00 2026 GMT
+            Not After : Feb 20 23:59:59 2027 GMT
+        Subject: CN=pb.ua
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:c4:3f:66:8b:02:5e:ee:5c:fc:6d:07:b2:2e:4e:
+                    19:53:90:26:57:5c:08:f9:7e:03:64:9e:fb:85:a7:
+                    09:9f:3d:7e:18:5a:e8:6a:bd:df:d1:12:99:94:f1:
+                    a2:63:cc:4c:30:69:ff:4f:5a:fc:61:cf:93:b8:5d:
+                    8e:10:1a:cb:21:db:40:90:d8:80:24:57:da:d8:47:
+                    b3:98:45:99:1b:e3:fa:a1:67:64:ba:7c:4d:77:b7:
+                    eb:0e:6d:08:49:33:db:d4:13:d5:83:e6:f6:a4:4c:
+                    5a:3e:0d:80:7f:27:7d:75:49:28:51:45:03:f4:b0:
+                    25:26:33:a5:8a:44:d6:72:44:a5:4a:6b:dd:1c:38:
+                    c2:8c:cd:d4:14:01:47:0a:3f:47:d0:da:11:1a:db:
+                    9a:86:cb:cd:23:33:8d:86:83:7e:c1:db:02:1d:91:
+                    89:3a:69:6c:db:d1:28:66:18:f6:0f:00:21:82:1d:
+                    8b:04:8c:e0:ca:fe:df:dc:5e:2b:79:05:01:49:04:
+                    91:54:8c:d1:91:a2:8b:73:e7:ad:4f:52:1e:60:47:
+                    29:ba:bc:60:a1:6f:b6:c5:8f:75:9e:d8:d7:c5:17:
+                    67:b7:80:f8:51:19:79:20:41:01:04:be:cd:42:57:
+                    c1:57:99:d1:43:7b:3c:9f:93:90:61:07:8e:ee:e4:
+                    c5:0f
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Authority Key Identifier: 
+                81:B8:0E:63:8A:89:12:18:E5:FA:3B:3B:50:95:9F:E6:E5:90:13:85
+            X509v3 Subject Key Identifier: 
+                9F:79:CA:00:F3:44:36:60:0A:7F:25:90:54:72:45:B9:40:69:6E:CF
+            X509v3 Subject Alternative Name: 
+                DNS:pb.ua, DNS:privatbank.ua
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+            X509v3 Key Usage: critical
+                Digital Signature, Key Encipherment
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crl.r2m01.amazontrust.com/r2m01.crl
+
+            Authority Information Access: 
+                OCSP - URI:http://ocsp.r2m01.amazontrust.com
+                CA Issuers - URI:http://crt.r2m01.amazontrust.com/r2m01.cer
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 4C:63:DC:98:E5:9C:1D:AB:88:F6:1E:8A:3D:DE:AE:8F:
+                                AB:44:A3:37:7B:5F:9B:94:C3:FB:A1:9C:FC:C1:BE:26
+                    Timestamp : Jan 23 00:20:56.443 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:46:02:21:00:D8:86:6F:CB:9B:A7:EC:A5:40:B7:D3:
+                                8B:00:A9:4A:E5:49:5E:59:5B:0B:2A:19:92:44:87:EA:
+                                65:8B:D8:2D:C1:02:21:00:BB:79:EA:C7:3E:49:D2:D6:
+                                C3:5E:86:66:14:BD:B0:4B:60:BE:D9:A5:05:72:FC:15:
+                                87:D5:7E:D7:AD:A4:2C:3E
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 1C:9F:68:2C:E9:FA:F0:45:69:50:F8:1B:96:8A:87:DD:
+                                DB:32:10:D8:4C:E6:C8:B2:E3:82:52:4A:C4:CF:59:9F
+                    Timestamp : Jan 23 00:20:56.366 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:20:36:7A:50:86:5F:F9:E4:FE:1B:59:36:C2:
+                                AF:B4:FB:FC:0A:D6:8F:94:D4:FA:50:88:D1:FA:9D:A9:
+                                DC:D2:76:48:02:21:00:B1:49:EF:DB:A7:4C:98:05:F4:
+                                AC:A2:BA:42:EA:70:2D:E4:48:84:EB:B9:C5:79:1C:B5:
+                                D0:5E:68:B6:15:42:AC
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 60:4C:9A:AF:7A:7F:77:5F:01:D4:06:FC:92:0D:C8:99:
+                                EB:0B:1C:7D:F8:C9:52:1B:FA:FA:17:77:3B:97:8B:C9
+                    Timestamp : Jan 23 00:20:56.615 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:21:00:86:E1:21:EF:5B:67:5E:76:87:A3:BA:
+                                5A:82:4A:B3:A7:B6:36:AE:03:BE:42:80:28:88:F7:BF:
+                                A7:35:C3:1E:19:02:20:55:24:8B:74:68:C5:23:55:24:
+                                14:8A:DC:6E:E4:30:26:99:3A:C4:70:E2:12:03:1E:12:
+                                74:7E:3C:EC:83:7E:1F
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        e2:62:21:dc:0d:55:d1:94:04:b9:06:7d:e0:32:02:00:52:2c:
+        24:ab:8b:1c:e1:54:dc:c2:32:90:f8:6f:c2:85:cb:ae:29:74:
+        06:46:21:a8:d7:d3:c7:89:bf:89:39:63:19:ea:89:3e:d2:99:
+        f5:f5:4b:55:3d:07:ed:ce:dd:4b:c3:d5:dd:9a:b9:f0:a4:ee:
+        da:1c:b6:ab:68:14:ac:95:77:6f:56:21:5e:0b:45:b1:f9:d2:
+        de:fb:70:2a:28:78:3d:88:bd:6f:a4:d8:ee:46:d8:05:d5:3d:
+        66:df:d6:7c:cb:90:55:68:09:68:27:fa:42:8c:8d:43:26:a3:
+        d4:25:46:ee:c5:81:0a:38:d6:a8:9a:42:f1:0e:d4:4c:68:45:
+        49:e7:ed:37:7a:35:68:4e:35:3a:b6:ed:a3:f2:00:51:b2:c5:
+        ed:e9:66:c8:df:94:1a:b7:58:10:d2:96:11:12:e8:c9:a5:bf:
+        89:8d:3e:ef:4b:15:94:e5:1f:ef:fc:5b:9b:39:d9:f4:e9:4c:
+        32:31:92:d8:5d:6d:12:9a:23:02:94:cf:05:9d:0a:5b:85:72:
+        bd:5f:a3:d9:6c:5a:7e:8e:2d:50:bf:4a:e6:2b:41:a0:f8:2e:
+        1c:28:18:71:73:f0:c9:cb:8b:15:24:fd:f1:56:6e:e2:a5:b1:
+        98:88:71:fa
+
+# fingerprint
+sha256 Fingerprint=8B:89:C3:14:D4:6D:81:39:A2:7A:B1:BE:CC:6B:B4:6E:99:D9:66:5E:10:F8:AD:7D:2E:12:96:35:B5:7C:E1:79

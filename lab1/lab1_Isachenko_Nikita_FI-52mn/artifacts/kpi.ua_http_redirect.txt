@@ -1,0 +1,6 @@
+# Command: curl -s -o /dev/null -D - http://kpi.ua/  (перевірка редиректу HTTP→HTTPS)
+# Date: 2026-12-11 10:51:10 EET
+
+HTTP/1.1 301 Moved Permanently
+Location: https://kpi.ua/
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
