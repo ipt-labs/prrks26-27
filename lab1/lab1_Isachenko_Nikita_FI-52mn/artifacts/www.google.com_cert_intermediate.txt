@@ -1,0 +1,50 @@
+# Command: openssl x509 -in www.google.com_chain_1.pem -noout -subject -issuer -dates -ext basicConstraints,keyUsage,authorityInfoAccess,crlDistributionPoints,nameConstraints + key/sig alg
+# Date: 2026-12-11 10:50:00 EET
+# OpenSSL 3.6.1 27 Jan 2026 (Library: OpenSSL 3.6.1 27 Jan 2026)
+
+subject=C=US, O=Google Trust Services, CN=WE2
+issuer=C=US, O=Google Trust Services LLC, CN=GTS Root R4
+notBefore=Dec 13 09:00:00 2023 GMT
+notAfter=Feb 20 14:00:00 2029 GMT
+X509v3 Key Usage: critical
+    Digital Signature, Certificate Sign, CRL Sign
+X509v3 Basic Constraints: critical
+    CA:TRUE, pathlen:0
+Authority Information Access: 
+    CA Issuers - URI:http://i.pki.goog/r4.crt
+X509v3 CRL Distribution Points: 
+    Full Name:
+      URI:http://c.pki.goog/r/r4.crl
+
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+                Public-Key: (256 bit)
+            Public Key Algorithm: id-ecPublicKey
+        Signature Algorithm: ecdsa-with-SHA384
+    Signature Algorithm: ecdsa-with-SHA384
+----------------------------------------
+# Command: openssl x509 -in www.google.com_chain_2.pem -noout -subject -issuer -dates -ext basicConstraints,keyUsage,authorityInfoAccess,crlDistributionPoints,nameConstraints + key/sig alg
+# Date: 2026-12-11 10:50:00 EET
+# OpenSSL 3.6.1 27 Jan 2026 (Library: OpenSSL 3.6.1 27 Jan 2026)
+
+subject=C=US, O=Google Trust Services LLC, CN=GTS Root R4
+issuer=C=BE, O=GlobalSign nv-sa, OU=Root CA, CN=GlobalSign Root CA
+notBefore=Nov 15 03:43:21 2023 GMT
+notAfter=Jan 28 00:00:42 2028 GMT
+X509v3 Key Usage: critical
+    Digital Signature, Certificate Sign, CRL Sign
+X509v3 Basic Constraints: critical
+    CA:TRUE
+Authority Information Access: 
+    CA Issuers - URI:http://i.pki.goog/gsr1.crt
+X509v3 CRL Distribution Points: 
+    Full Name:
+      URI:http://c.pki.goog/r/gsr1.crl
+
+                ASN1 OID: secp384r1
+                NIST CURVE: P-384
+                Public-Key: (384 bit)
+            Public Key Algorithm: id-ecPublicKey
+        Signature Algorithm: sha256WithRSAEncryption
+    Signature Algorithm: sha256WithRSAEncryption
+----------------------------------------

@@ -1,0 +1,18 @@
+# Command: curl -s -D - -o /dev/null https://kpi.ua/   (GET; set-cookie значення приховано)
+# Date: 2026-12-11 10:50:24 EET
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: text/html; charset=UTF-8
+Content-Length: 95855
+Connection: keep-alive
+Cache-Control: max-age=180, public
+Date: Fri, 11 Dec 2026 08:12:15 GMT
+Content-language: UK
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+Last-Modified: Fri, 11 Dec 2026 08:14:34 GMT
+ETag: "1796976874"
+Vary: Cookie
+
