@@ -1,0 +1,75 @@
+# Command: openssl x509 -in kpi.ua_chain_1.pem -noout -subject -issuer -dates -ext basicConstraints,keyUsage,authorityInfoAccess,crlDistributionPoints,nameConstraints + key/sig alg
+# Date: 2026-12-11 10:50:03 EET
+# OpenSSL 3.6.1 27 Jan 2026 (Library: OpenSSL 3.6.1 27 Jan 2026)
+
+subject=C=US, O=Let's Encrypt, CN=YE1
+issuer=C=US, O=ISRG, CN=Root YE
+notBefore=Sep  3 00:00:00 2025 GMT
+notAfter=Sep  2 23:59:59 2028 GMT
+X509v3 Key Usage: critical
+    Digital Signature, Certificate Sign, CRL Sign
+X509v3 Basic Constraints: critical
+    CA:TRUE, pathlen:0
+Authority Information Access: 
+    CA Issuers - URI:http://ye.i.lencr.org/
+X509v3 CRL Distribution Points: 
+    Full Name:
+      URI:http://ye.c.lencr.org/
+
+                ASN1 OID: secp384r1
+                NIST CURVE: P-384
+                Public-Key: (384 bit)
+            Public Key Algorithm: id-ecPublicKey
+        Signature Algorithm: ecdsa-with-SHA384
+    Signature Algorithm: ecdsa-with-SHA384
+----------------------------------------
+# Command: openssl x509 -in kpi.ua_chain_2.pem -noout -subject -issuer -dates -ext basicConstraints,keyUsage,authorityInfoAccess,crlDistributionPoints,nameConstraints + key/sig alg
+# Date: 2026-12-11 10:50:03 EET
+# OpenSSL 3.6.1 27 Jan 2026 (Library: OpenSSL 3.6.1 27 Jan 2026)
+
+subject=C=US, O=ISRG, CN=Root YE
+issuer=C=US, O=Internet Security Research Group, CN=ISRG Root X2
+notBefore=May 13 00:00:00 2026 GMT
+notAfter=Sep  2 23:59:59 2032 GMT
+X509v3 Key Usage: critical
+    Certificate Sign, CRL Sign
+X509v3 Basic Constraints: critical
+    CA:TRUE
+Authority Information Access: 
+    CA Issuers - URI:http://x2.i.lencr.org/
+X509v3 CRL Distribution Points: 
+    Full Name:
+      URI:http://x2.c.lencr.org/
+
+                ASN1 OID: secp384r1
+                NIST CURVE: P-384
+                Public-Key: (384 bit)
+            Public Key Algorithm: id-ecPublicKey
+        Signature Algorithm: ecdsa-with-SHA384
+    Signature Algorithm: ecdsa-with-SHA384
+----------------------------------------
+# Command: openssl x509 -in kpi.ua_chain_3.pem -noout -subject -issuer -dates -ext basicConstraints,keyUsage,authorityInfoAccess,crlDistributionPoints,nameConstraints + key/sig alg
+# Date: 2026-12-11 10:50:03 EET
+# OpenSSL 3.6.1 27 Jan 2026 (Library: OpenSSL 3.6.1 27 Jan 2026)
+
+subject=C=US, O=Internet Security Research Group, CN=ISRG Root X2
+issuer=C=US, O=Internet Security Research Group, CN=ISRG Root X1
+notBefore=May 13 00:00:00 2026 GMT
+notAfter=Sep  2 23:59:59 2032 GMT
+X509v3 Key Usage: critical
+    Certificate Sign, CRL Sign
+X509v3 Basic Constraints: critical
+    CA:TRUE
+Authority Information Access: 
+    CA Issuers - URI:http://x1.i.lencr.org/
+X509v3 CRL Distribution Points: 
+    Full Name:
+      URI:http://x1.c.lencr.org/
+
+                ASN1 OID: secp384r1
+                NIST CURVE: P-384
+                Public-Key: (384 bit)
+            Public Key Algorithm: id-ecPublicKey
+        Signature Algorithm: sha256WithRSAEncryption
+    Signature Algorithm: sha256WithRSAEncryption
+----------------------------------------

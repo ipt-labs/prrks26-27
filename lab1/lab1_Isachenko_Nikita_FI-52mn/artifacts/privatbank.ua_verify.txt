@@ -1,0 +1,17 @@
+# Command: openssl verify (chain from server, root from system trust stores)
+# Date: 2026-12-11 10:50:02 EET
+# OpenSSL 3.6.1 27 Jan 2026 (Library: OpenSSL 3.6.1 27 Jan 2026)
+
+## a) Homebrew OpenSSL default CA file (OPENSSLDIR: "/opt/homebrew/etc/openssl@3")
+privatbank.ua_chain_0.pem: OK
+Chain:
+depth=0: CN=pb.ua (untrusted)
+depth=1: C=US, O=Amazon, CN=Amazon RSA 2048 M01 (untrusted)
+depth=2: C=US, O=Amazon, CN=Amazon Root CA 1
+
+## b) macOS system roots (security find-certificate -a -p SystemRootCertificates.keychain)
+privatbank.ua_chain_0.pem: OK
+Chain:
+depth=0: CN=pb.ua (untrusted)
+depth=1: C=US, O=Amazon, CN=Amazon RSA 2048 M01 (untrusted)
+depth=2: C=US, O=Amazon, CN=Amazon Root CA 1
