@@ -1,0 +1,26 @@
+# Command: openssl ocsp -issuer privatbank.ua_chain_1.pem -cert privatbank.ua_chain_0.pem -url http://ocsp.r2m01.amazontrust.com -CAfile <macOS roots> -resp_text
+# Date: 2026-12-11 10:51:09 EET
+
+WARNING: no nonce in response
+Response verify OK
+OCSP Response Data:
+    OCSP Response Status: successful (0x0)
+    Response Type: Basic OCSP Response
+    Version: 1 (0x0)
+    Responder Id: 81B80E638A891218E5FA3B3B50959FE6E5901385
+    Produced At: Dec 10 21:37:50 2026 GMT
+    Responses:
+    Certificate ID:
+      Hash Algorithm: sha1
+      Issuer Name Hash: A17551059D2110D201B9081B73338F1C3CC7BD5F
+      Issuer Key Hash: 81B80E638A891218E5FA3B3B50959FE6E5901385
+      Serial Number: 0E8D726E0EF4DDFB09A23DF22EFF00CB
+    Cert Status: good
+    This Update: Dec 10 21:21:00 2026 GMT
+    Next Update: Dec 17 20:21:00 2026 GMT
+
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+privatbank.ua_chain_0.pem: good
+	This Update: Dec 10 21:21:00 2026 GMT
+	Next Update: Dec 17 20:21:00 2026 GMT

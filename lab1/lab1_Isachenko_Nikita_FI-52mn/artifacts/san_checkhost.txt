@@ -1,0 +1,10 @@
+# Command: openssl x509 -in <host>_chain_0.pem -noout -checkhost <name>
+# Date: 2026-12-11 10:51:23 EET
+
+[www.google.com_chain_0.pem] Hostname www.google.com does match certificate
+[www.google.com_chain_0.pem] Hostname google.com does NOT match certificate
+[privatbank.ua_chain_0.pem] Hostname privatbank.ua does match certificate
+[privatbank.ua_chain_0.pem] Hostname pb.ua does match certificate
+[privatbank.ua_chain_0.pem] Hostname www.privatbank.ua does NOT match certificate
+[kpi.ua_chain_0.pem] Hostname kpi.ua does match certificate
+[kpi.ua_chain_0.pem] Hostname www.kpi.ua does NOT match certificate
