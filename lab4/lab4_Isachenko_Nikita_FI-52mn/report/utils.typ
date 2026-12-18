@@ -66,3 +66,16 @@
 #let lbl(name, sub) = align(center, text(size: 8.5pt)[*#name* #if sub != none [\ #text(size: 7.5pt)[#sub]]])
 #let nd(p, name, sub: none, fill: white) = node(p, lbl(name, sub), fill: fill)
 #let lab(t) = text(size: 8pt, weight: "bold", fill: tcol)[#t]
+
+// ---------- Таблиця порівняння месенджерів ----------
+// #msg-table(caption: [...], [Питання], [Signal], [WhatsApp], [Telegram], [Viber], ...)
+#let msg-table(caption: none, head: [*Питання*], ..cells) = figure(
+  tiny(table(
+    columns: (2.5cm, 1fr, 1fr, 1fr, 1fr),
+    align: left + top,
+    inset: 3.5pt,
+    table.header(head, [*Signal*], [*WhatsApp*], [*Telegram*], [*Viber*]),
+    ..cells,
+  )),
+  caption: caption,
+)
