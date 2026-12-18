@@ -1,8 +1,7 @@
 #import "/template.typ": *
+#import "/utils.typ": *
 #show: report.with(number: 1, title: [Дослідження реалізацій протоколу SSL/TLS])
 
-// ---------- Посилання: нумерація за порядком першої згадки ----------
-#let acc = " (дата звернення: 11.12.2026)"
 #let refs = (
   openssl: [OpenSSL 3.6 manual pages: openssl-s_client(1), openssl-x509(1), openssl-verify(1), openssl-ocsp(1). URL: https://docs.openssl.org/3.6/man1/],
   rfc9846: [RFC 9846. The Transport Layer Security (TLS) Protocol Version 1.3 (July 2026; замінює RFC 8446, RFC 5246, RFC 7627). URL: https://www.rfc-editor.org/rfc/rfc9846],
@@ -31,33 +30,10 @@
   requests: [Requests documentation. Advanced Usage — SSL Cert Verification. URL: https://requests.readthedocs.io/en/latest/user/advanced/],
   curl: [curl man page (-k, \-\-insecure; \-\-cacert). URL: https://curl.se/docs/manpage.html],
 )
-#let cited = state("cited", ())
-#let reg(ks) = for k in ks {
-  assert(k in refs, message: "unknown ref " + k)
-  cited.update(a => if k in a { a } else { a + (k,) })
-}
-#let num(k) = context { str(cited.get().position(x => x == k) + 1) }
-// [N, M]
-#let c(..keys) = {
-  let ks = keys.pos()
-  reg(ks)
-  context {
-    let a = cited.get()
-    "[" + ks.map(k => str(a.position(x => x == k) + 1)).join(", ") + "]"
-  }
-}
-// [N, §x]
-#let cs(k, loc) = { reg((k,)); [\[#num(k), #loc\]] }
 
 #set par(spacing: 0.9em)
 #show figure: set block(breakable: true)
 #show table: set par(justify: false)
-#let small(body) = { set text(size: 9.5pt); body }
-#let out(file, body, breakable: false) = block(breakable: breakable)[
-  #text(size: 10pt, style: "italic")[#file]
-  #v(-0.5em)
-  #body
-]
 
 = Мета роботи
 
@@ -389,12 +365,7 @@ if (1 + 2 + payload + 16 > s->s3->rrec.length)
 
 = Перелік використаних джерел
 
-#context {
-  let a = cited.final()
-  set par(justify: false, spacing: 0.5em)
-  set text(size: 10.5pt)
-  enum(numbering: "1.", ..a.map(k => [#refs.at(k)#acc]))
-}
+#sources(refs, suffix: acc)
 
 = Висновки
 
