@@ -2,11 +2,11 @@
 #let report(
   number: none,
   title: none,
-  student: "Ісаченко Нікіта Сергійович",
+  authors: ("Ісаченко Нікіта", "Фурутіна Євгенія"),
   group: "ФІ-52мн",
   body,
 ) = {
-  set document(title: "Лабораторна робота №" + str(number), author: student)
+  set document(title: "Лабораторна робота №" + str(number), author: authors)
   set page(paper: "a4", margin: 2cm, numbering: "1")
   set text(font: "Times New Roman", size: 12pt, lang: "uk")
   set par(justify: true, leading: 0.65em)
@@ -22,7 +22,7 @@
   align(center)[
     #heading(level: 1, numbering: none)[#text(size: 14pt)[Лабораторна робота №#number] \ #title]
     #v(0.3em)
-    #student, #group
+    #authors.join(", "), #group
   ]
   v(0.8em)
   body
