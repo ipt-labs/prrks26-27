@@ -1,5 +1,5 @@
-#import "/template.typ": *
-#import "/utils.typ": *
+#import "./template.typ": *
+#import "./utils.typ": *
 #show: report.with(number: 1, title: [Дослідження реалізацій протоколу SSL/TLS])
 
 #let refs = (
@@ -365,7 +365,7 @@ if (1 + 2 + payload + 16 > s->s3->rrec.length)
 
 = Перелік використаних джерел
 
-#sources(refs, suffix: acc)
+#sources(refs)
 
 = Висновки
 
