@@ -1,0 +1,160 @@
+# Command: openssl s_client -connect www.google.com:443 -servername www.google.com -tls1 -cipher DEFAULT@SECLEVEL=0 </dev/null   (PEM-блок вирізано)
+# Date: 2026-12-11 10:50:22 EET
+# OpenSSL 3.6.1 27 Jan 2026 (Library: OpenSSL 3.6.1 27 Jan 2026)
+
+Connecting to 142.251.152.119
+depth=2 C=US, O=Google Trust Services LLC, CN=GTS Root R4
+verify return:1
+depth=1 C=US, O=Google Trust Services, CN=WE2
+verify return:1
+depth=0 CN=www.google.com
+verify return:1
+CONNECTED(00000006)
+---
+Certificate chain
+ 0 s:CN=www.google.com
+   i:C=US, O=Google Trust Services, CN=WE2
+   a:PKEY: EC, (prime256v1); sigalg: ecdsa-with-SHA256
+   v:NotBefore: Nov 30 08:37:10 2026 GMT; NotAfter: Feb 22 08:37:09 2027 GMT
+ 1 s:C=US, O=Google Trust Services, CN=WE2
+   i:C=US, O=Google Trust Services LLC, CN=GTS Root R4
+   a:PKEY: EC, (prime256v1); sigalg: ecdsa-with-SHA384
+   v:NotBefore: Dec 13 09:00:00 2023 GMT; NotAfter: Feb 20 14:00:00 2029 GMT
+ 2 s:C=US, O=Google Trust Services LLC, CN=GTS Root R4
+   i:C=BE, O=GlobalSign nv-sa, OU=Root CA, CN=GlobalSign Root CA
+   a:PKEY: EC, (secp384r1); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Nov 15 03:43:21 2023 GMT; NotAfter: Jan 28 00:00:42 2028 GMT
+---
+Server certificate
+subject=CN=www.google.com
+issuer=C=US, O=Google Trust Services, CN=WE2
+---
+No client certificate CA names sent
+Peer signing digest: SHA1
+Peer signature type: ecdsa_sha1
+Peer Temp Key: X25519, 253 bits
+---
+SSL handshake has read 2980 bytes and written 226 bytes
+Verification: OK
+---
+New, TLSv1.0, Cipher is ECDHE-ECDSA-AES128-SHA
+Protocol: TLSv1
+Server public key is 256 bit
+Secure Renegotiation IS supported
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+SSL-Session:
+    Protocol  : TLSv1
+    Cipher    : ECDHE-ECDSA-AES128-SHA
+    Session-ID: F0CA14F6334C7560635BA183423F60774096E3206CC7B9193F82B6E27A242A89
+    Session-ID-ctx: 
+    Master-Key: FC05A693707E47ED71717F40985BB6B91B0619C1D8EC8D5404F1055E3FB07AFA35A879F5FCFBF8A9D077CA830DB0FC46
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 100800 (seconds)
+    TLS session ticket:
+    0000 - 02 fe 6d 69 9c 77 c6 91-5f 56 8d 75 ee 3d 71 4f   ..mi.w.._V.u.=qO
+    0010 - f5 f7 fc 18 a9 a2 f9 40-e6 60 fb 42 82 96 78 15   .......@.`.B..x.
+    0020 - 75 79 95 d5 25 40 40 1d-20 b4 ff 83 59 c6 bb 13   uy..%@@. ...Y...
+    0030 - 09 43 e2 eb 41 4c 1c ad-db d3 26 87 84 87 79 cf   .C..AL....&...y.
+    0040 - 86 21 46 9f df c2 51 ad-16 84 d9 1b 21 9d f7 16   .!F...Q.....!...
+    0050 - 97 c4 18 69 e2 07 a8 d8-df a0 ff f3 51 6a f1 df   ...i........Qj..
+    0060 - da 11 2e fb a2 80 ca b3-f2 c2 39 fe bf 33 48 4f   ..........9..3HO
+    0070 - f2 92 16 91 f7 a1 b2 8a-22 4c 66 f2 b3 c8 3f 87   ........"Lf...?.
+    0080 - dd d7 c6 60 85 66 79 6b-76 91 b8 d1 b3 5c 90 16   ...`.fykv....\..
+    0090 - fe 9c 52 35 6d 61 1a c9-94 54 3f 92 3c 69 40 69   ..R5ma...T?.<i@i
+    00a0 - 4c b6 98 ce 9f cf df 4b-b2 26 78 35 09 6b 2f 07   L......K.&x5.k/.
+    00b0 - 20 94 07 6a c5 6c 7c ea-ea d7 08 bd 8a 07 e3 2a    ..j.l|........*
+    00c0 - 7c d1 db c3 fb 7e d2 83-b4 19 fe b3 65 fc 0e 71   |....~......e..q
+    00d0 - 7b 20 c7 5f 64 96 68 76-19 46 4c 50 50 28 af eb   { ._d.hv.FLPP(..
+    00e0 - 5c 56 f5 32 28                                    \V.2(
+
+    Start Time: 1796979023
+    Timeout   : 7200 (sec)
+    Verify return code: 0 (ok)
+    Extended master secret: yes
+---
+DONE
+========================================
+# Command: openssl s_client -connect www.google.com:443 -servername www.google.com -tls1_1 -cipher DEFAULT@SECLEVEL=0 </dev/null   (PEM-блок вирізано)
+# Date: 2026-12-11 10:50:23 EET
+# OpenSSL 3.6.1 27 Jan 2026 (Library: OpenSSL 3.6.1 27 Jan 2026)
+
+Connecting to 142.251.152.119
+depth=2 C=US, O=Google Trust Services LLC, CN=GTS Root R4
+verify return:1
+depth=1 C=US, O=Google Trust Services, CN=WE2
+verify return:1
+depth=0 CN=www.google.com
+verify return:1
+CONNECTED(00000006)
+---
+Certificate chain
+ 0 s:CN=www.google.com
+   i:C=US, O=Google Trust Services, CN=WE2
+   a:PKEY: EC, (prime256v1); sigalg: ecdsa-with-SHA256
+   v:NotBefore: Nov 30 08:37:10 2026 GMT; NotAfter: Feb 22 08:37:09 2027 GMT
+ 1 s:C=US, O=Google Trust Services, CN=WE2
+   i:C=US, O=Google Trust Services LLC, CN=GTS Root R4
+   a:PKEY: EC, (prime256v1); sigalg: ecdsa-with-SHA384
+   v:NotBefore: Dec 13 09:00:00 2023 GMT; NotAfter: Feb 20 14:00:00 2029 GMT
+ 2 s:C=US, O=Google Trust Services LLC, CN=GTS Root R4
+   i:C=BE, O=GlobalSign nv-sa, OU=Root CA, CN=GlobalSign Root CA
+   a:PKEY: EC, (secp384r1); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Nov 15 03:43:21 2023 GMT; NotAfter: Jan 28 00:00:42 2028 GMT
+---
+Server certificate
+subject=CN=www.google.com
+issuer=C=US, O=Google Trust Services, CN=WE2
+---
+No client certificate CA names sent
+Peer signing digest: SHA1
+Peer signature type: ecdsa_sha1
+Peer Temp Key: X25519, 253 bits
+---
+SSL handshake has read 2998 bytes and written 245 bytes
+Verification: OK
+---
+New, TLSv1.0, Cipher is ECDHE-ECDSA-AES128-SHA
+Protocol: TLSv1.1
+Server public key is 256 bit
+Secure Renegotiation IS supported
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+SSL-Session:
+    Protocol  : TLSv1.1
+    Cipher    : ECDHE-ECDSA-AES128-SHA
+    Session-ID: 276A232737C3E17BF15BC201CC9D15142FFC8261C230A8DC2D1BC729FA0EA62E
+    Session-ID-ctx: 
+    Master-Key: 2CC6E958F46A93E15F044E60661D43D3439586D1E6DB62BE56B3994E22C836E03AA691D89A224516DDF4A44C8E023F4C
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 100800 (seconds)
+    TLS session ticket:
+    0000 - 02 fe 6d 69 9c 77 c6 91-5f 56 8d 75 ee 3d 71 4f   ..mi.w.._V.u.=qO
+    0010 - 3a c5 54 3d 37 67 8f d5-20 e7 19 be 1b a1 40 02   :.T=7g.. .....@.
+    0020 - 67 50 1b 69 b5 17 23 23-f5 37 0b 4a f2 5a f8 62   gP.i..##.7.J.Z.b
+    0030 - d4 3d cb 0e 66 69 89 ea-2b 62 7e bc 0f 60 61 e7   .=..fi..+b~..`a.
+    0040 - 0a c9 6b ca 06 07 d9 4d-08 c1 51 88 1c 7f d4 e0   ..k....M..Q.....
+    0050 - d2 0f 48 d8 32 87 16 fd-71 79 ce 20 db e6 75 8d   ..H.2...qy. ..u.
+    0060 - 80 de c6 aa f6 e6 c8 7f-66 43 0e a9 43 df f7 56   ........fC..C..V
+    0070 - 1e 5f 65 21 69 c5 1a 30-4d d0 59 5c 3e 58 71 3b   ._e!i..0M.Y\>Xq;
+    0080 - 87 c5 bc 64 da 9d d1 44-b1 00 f8 68 ba 78 1e 73   ...d...D...h.x.s
+    0090 - 88 df b2 35 9a 87 59 64-8c 8d b3 bd a9 97 ef a1   ...5..Yd........
+    00a0 - 15 ce cc f0 09 4c ac b4-87 c2 de c0 d2 68 2a e3   .....L.......h*.
+    00b0 - a8 3b 2a 6c 08 54 d3 cd-38 e2 b4 94 93 9b 70 6a   .;*l.T..8.....pj
+    00c0 - 65 5f c2 0f b8 a0 b7 75-15 31 16 b9 ea 28 59 33   e_.....u.1...(Y3
+    00d0 - 60 d2 59 43 65 98 1c 0e-d7 87 4c 50 50 4f de ab   `.YCe.....LPPO..
+    00e0 - c4 7b 5a 0d bc                                    .{Z..
+
+    Start Time: 1796979023
+    Timeout   : 7200 (sec)
+    Verify return code: 0 (ok)
+    Extended master secret: yes
+---
+DONE
+========================================

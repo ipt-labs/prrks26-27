@@ -1,0 +1,6 @@
+# Command: curl -s -o /dev/null -D - http://www.google.com/  (перевірка редиректу HTTP→HTTPS)
+# Date: 2026-12-11 10:51:09 EET
+
+HTTP/1.1 200 OK
+Content-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-bR2U6ju4CbYydP00q1cPUg' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp
+Set-Cookie: __Secure-STRP=ABNhA6jCgPRr4D-2SA9S32HfCIHdPGdQpK8nSTRt7tBmYSmiwXUOfPzJ89NwPo49dAmDTaywtQKyDhzsCFGZZlgdYKIntSDt-v0s; expires=Fri, 11-Dec-2026 08:56:11 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=strict
