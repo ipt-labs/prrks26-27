@@ -1,0 +1,2 @@
+default:
+    typst compile --root report report/report.typ lab4_Furutina_Isachenko_FI-52mn.pdf
