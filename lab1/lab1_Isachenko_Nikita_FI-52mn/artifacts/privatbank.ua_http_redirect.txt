@@ -1,0 +1,5 @@
+# Command: curl -s -o /dev/null -D - http://privatbank.ua/  (перевірка редиректу HTTP→HTTPS)
+# Date: 2026-12-11 10:51:09 EET
+
+HTTP/1.1 301 Moved Permanently
+Location: https://privatbank.ua:443/
